@@ -5,15 +5,15 @@
 body{
     font-family: 'font.ttf', sans-serif;
     text-align: center;
-    background-color: #ffffff;
-    color: #1b1a16;
+    background-color: #f0efef;
+    color: #1a1919;
 }
 h4{
     margin-bottom: -10px;
     text-decoration: underline;
 }
 a{
-    color: #740019;
+    color: #4b0c0c;
     text-decoration: none;
 }
 a:hover{
